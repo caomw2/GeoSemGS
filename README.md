@@ -1,5 +1,5 @@
 <div align="center">
-<h1>GeoSemGS: Geometry- and Semantics-Guided Gaussian Splatting for Surface Reconstruction from Sparse Views</h1>
+<h1>GeoSemGS: Geometry and Semantics Guided Gaussian Splatting for Sparse-View Surface Reconstructions</h1>
 </div>
 
 ## ☁ Introduction
