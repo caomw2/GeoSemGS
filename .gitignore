@@ -1,0 +1,31 @@
+# Datasets and experiment outputs
+data/
+checkpoints/
+output/
+ply_outputs/
+scripts/tmp/
+offline_packages/
+
+# Pretrained weights and checkpoints (publish them as Release assets instead)
+*.ckpt
+*.pth
+*.pt
+dinov3/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Meshes
+*.ply
+
+# Paper draft
+GeoSemGS_Final.pdf
